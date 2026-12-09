@@ -5,7 +5,7 @@ from aiohttp import web
 # Токен автоматически подтянется из поля "Bot Token" на сайте Bothost!
 DISCORD_TOKEN = os.environ.get("BOT_TOKEN") or os.environ.get("TOKEN") or "ВСТАВЬТЕ_ТОКЕН_СЮДА_НА_ВСЯКИЙ_СЛУЧАЙ"
 GUILD_ID = 123456789012345678  # Вставьте ID вашего сервера (ТОЛЬКО ЦИФРЫ, без кавычек!)
-SECRET_KEY = "МойСекретныйКлюч123"  # Ваш придуманный ключ (как в Google Таблице)
+SECRET_KEY = "ZomboidSecret2026"  # Ваш придуманный ключ (как в Google Таблице)
 
 intents = discord.Intents.default()
 intents.members = True
